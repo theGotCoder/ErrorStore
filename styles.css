@@ -1,0 +1,1174 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* //-----------> ROOTS SECTION  */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    font-family: "Open Sans", serif;
+}
+
+body {
+    overflow-x: hidden;
+     background-color: #1A1A19;
+}
+
+/* ---------------------------------------------------------------------------------------------------------------------- */
+/* -------> HEADER SECTION  */
+/* ---------------------------------------------------------------------------------------------------------------------- */
+
+header { 
+    background-color: rgb(34, 40, 49 );
+    box-shadow: 0 0 10px black;
+    width: 100vw;
+    height: 7rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5rem 0 5rem;
+    text-align: center;
+    align-items: center;
+    /* position: fixed; */
+    transition: all 0.3s ease;
+    transition: all 0.3s ease;
+}
+.webicon { 
+   width: 17rem;
+   /* border: 2px solid black; */
+    border-radius: 5px;
+    padding: 0.5rem;
+    cursor: pointer;
+   /* background-color: red; */
+}
+.webicon h1 , a{
+    
+    font-weight: 3rem;
+    color: white;
+}
+.webicon .str  {
+    
+    background-color: #FF0000;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    
+}
+/* ----------> NAV LINKS SECTION  */
+
+
+.navbar ul {
+    display: flex;
+    gap: 3rem;
+    font-size: 1.5rem;
+}
+
+.navbar ul li {
+    position: relative;
+}
+.navbar ul li a {
+    color: white;
+    font-weight: bolder;
+    transition: all 0.3s ease-in-out;
+}
+.navbar ul li a:hover{
+    color: #FF0000;
+    transform: scale(0.5);
+    
+}
+
+
+/* -----> search button */
+
+.Search-btn .sbtn {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.sbtn i {
+    font-size: 2rem;
+    color: #FF0000;
+}
+
+/* //-------------> search button operation */
+
+.Search-sec {
+    position: absolute;
+    z-index: 99;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0.9;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(-100%);
+    transition: all 0.3s ease;
+} 
+
+.searchpos {
+    width: 70rem;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px;
+    background-color:transparent;
+    position: relative;
+    top: -100px;
+    transition:  all 0.3s ease;
+
+}
+
+ .search {
+    width: 70rem;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: #FF0000;
+    color: white;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    transition:  all 0.3s ease;
+}
+
+.search::placeholder {
+    color: black;
+    font-weight: 500;
+}
+
+ .search-sub {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    z-index: 1;
+    width: 4rem;
+    height: 50px;
+    border-top-right-radius:25px;
+    border-bottom-right-radius:25px;
+
+}
+.search-sub:hover {
+    background-color: #ff4949;
+}
+
+ .close-sub {
+    width: 20rem;
+    height: 50px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: absolute;
+    top: -100px;
+    left: -10px;
+    transition: all 0.3s ease;
+    
+}
+ .close-sub:hover {
+
+    background-color: transparent;
+    opacity: 0.9;
+    color: white;
+    border: 1px solid #FF0000;
+}
+
+
+
+.active {
+
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    opacity: 0.9;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(0);
+
+}
+
+
+/* //------------> hammburger section  */
+.hamburger {
+    display: none;
+}
+.hamburger button i {
+    color: #FF0000;
+}
+.hamburger button i:hover {
+    color: #FF0000;
+}
+
+.bar {
+
+    background-color: transparent;
+    width: 3rem;
+    height: 3rem;
+    border: none;
+    display: none;
+
+}
+
+.bar-close {
+    display: none;
+}
+
+.bar i {
+    font-size: 2.5rem;
+}
+
+
+/* ------------------------------------------------------ */
+/* // media screen for nav bar  */
+/* -------------------------------------------------------- */
+
+
+@media (max-width:1000px) {
+
+    header {
+        position: relative;
+        z-index: 99;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 3rem 0 3rem;
+    }
+    /* //-----------> ICON SECTION  */
+
+    .webicon { 
+        width: 14rem;
+        /* border: 2px solid black; */
+         border-radius: 5px;
+         padding: 0.5rem;
+         cursor: pointer;
+        /* background-color: red; */
+     }
+     .webicon h1 , a{
+         
+         font-size: 1.5rem;
+         color: white;
+     }
+     .webicon .str  {
+         
+         background-color: #FF0000;
+         color: white;
+         padding: 0.3rem;
+         border-radius: 5px;
+    }     
+
+    /* //------------> nav bar section  */
+    
+    .navbar  {
+
+        width: 100%;
+       height: 100vh;
+        background-color: transparent;
+        position: absolute;
+        z-index: 98;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.9);
+        
+        transform: translateX(-100%);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transition: all 0.3s ease;
+        
+    
+    }
+
+    .navbar ul {
+        display: flex;
+        gap: 3rem;
+        font-size: 1.5rem;
+        flex-direction: column;
+        text-align: center;
+    }
+    .navbar ul li a {
+        color: white;
+    }
+
+    .hamburger {
+        display: block;
+        z-index: 99;
+    }
+
+
+    .bar-open {
+        display: block;
+        cursor: pointer;
+        
+    }
+
+
+
+    /* //visble sction ; */
+
+    .visible .navbar {
+
+        transform: translateX(0);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+
+
+    }
+
+    .bar {
+        color: #FF0000;
+    }
+
+    .visible .bar-close {
+        display: block;
+        z-index: 99;
+        
+    }
+    .visible .bar-open {
+        display: none;
+    }
+
+
+    .searchpos {
+        width: 65rem;
+        height: 50px;
+        border: none;
+        outline: none;
+        padding: 10px;
+        border-radius: 25px;
+        background-color: transparent;
+        position: relative;
+        top: -100px;
+    
+    }
+    
+     .search {
+        width: 65rem;
+        height: 50px;
+        border: none;
+        outline: none;
+        padding: 10px;
+        border-radius: 25px;
+        background-color: rgb(156, 154, 154);
+        position: absolute;
+        top: 0px;
+        left: 0;
+    }
+ 
+}
+
+@media (max-width:600px) {
+
+    .searchpos {
+        width: 40rem;
+        height: 50px;
+        border: none;
+        outline: none;
+        padding: 10px;
+        border-radius: 25px;
+        background-color: transparent;
+        position: relative;
+        top: -100px;
+    
+    }
+    
+     .search {
+        width: 40rem;
+        height: 50px;
+        border: none;
+        outline: none;
+        padding: 10px;
+        border-radius: 25px;
+        background-color: rgb(156, 154, 154);
+        position: absolute;
+        top: 0px;
+        left: 0;
+    }
+
+}
+@media (max-width:400px) {
+
+    .searchpos {
+        width: 35rem;
+        height: 50px;
+        border: none;
+        outline: none;
+        padding: 10px;
+        border-radius: 25px;
+        background-color: aqua;
+        position: relative;
+        top: -100px;
+    
+    }
+    
+     .search {
+        width: 35rem;
+        height: 50px;
+        border: none;
+        outline: none;
+        padding: 10px;
+        border-radius: 25px;
+        background-color: rgb(156, 154, 154);
+        position: absolute;
+        top: 0px;
+        left: 0;
+    }
+
+}
+
+
+
+/* -------------------------------------------------------------------------------------------------------------------------------
+//        HEADER SECTION END 
+------------------------------------------------------------------------------------------------------------------------------- */ 
+
+
+/* -------------------------------------------------------------------------------------------------------------------------------
+//        HERO SECTION 
+------------------------------------------------------------------------------------------------------------------------------- */
+
+.Hero-sec {
+    position: relative;
+    width: 100vw;
+    height: calc(100vh - 7rem);
+    padding: 0 5rem 0 5rem;
+    transition: all 0.3s ease;
+}
+
+.Hero-sec .slider .item {
+    position: absolute;
+    inset: 0 0 0 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.Hero-sec .slider .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: all 0.3s ease;
+
+}
+
+.Hero-sec .slider .item::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-image: linear-gradient( to top , black 30% , transparent );
+}
+
+.Hero-sec .slider .item .image-des {
+
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    padding: 0 5rem 0 5rem;
+    top: 150px;
+    width: 50%;
+    color: white;
+}
+
+.image-des h4 {
+    font-size: 1.5rem;
+    padding-bottom: 0.3rem;
+}
+.image-des h1 {
+    font-size: 3rem;
+    padding-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+.image-des p {
+    font-size: 1.5rem;
+    padding-bottom: 3rem;
+}
+.image-des button {
+    width: 13rem;
+    height: 30px;
+    background-color: #FF0000;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.image-des button a {
+    color: #FFE8C5;
+}
+.image-des button:hover {
+    background-color: transparent;
+    border: 1px solid #FF0000;
+}
+
+.Hero-sec .slider .item.slider1 {
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+
+
+/* //////////////// KEY FRAME  */
+@keyframes ShowingC {
+
+    to {
+        transform: translateX(0);
+        filter: blur(0);
+        opacity: 1;
+    }
+    
+}
+
+.Hero-sec .slider .item.slider1 h4 ,
+.Hero-sec .slider .item.slider1 h1 ,
+.Hero-sec .slider .item.slider1 p ,
+.Hero-sec .slider .item.slider1 button  {
+    transform: translate(-30px);
+    filter: blur(20px);
+    opacity: 0;
+    animation: ShowingC 0.5s 0.5s ease forwards;
+}
+
+/* ////////// FORWARD AND BACKEARD BUTTONS  */
+
+.Move-btn {
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    right: 5rem ;
+    top :30%;
+}
+.Move-btn button {
+    width: 35px;
+    height: 35px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+button i {
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.Move-btn button:hover {
+    
+    background-color: #FFA27F;
+    border: none;
+    border-radius: 25px;
+}
+button i:hover {
+    color: black;
+}
+
+
+
+/* /////////////// RADIO BUTTONS  */
+
+.Radion-btn {
+    position: absolute;
+    z-index: 11;
+    bottom: 20px;
+    margin: auto;
+    /* background-color: aqua; */
+    width: 90%;
+    height: 25px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Radion-btn .radio {
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border: none;
+    border-radius: 25px;
+    filter: brightness(0.5);
+    transition: all 0.3s ease;
+}
+
+.Radion-btn .radio.slider1 {
+    width: 35px;
+    filter: brightness(1);
+}
+
+
+/* ///////----------------> MEADIA QUERY RESPONSIVE HERO SECTION */
+
+@media (max-width:1000px) {
+
+
+    .Hero-sec {
+        position: relative;
+        width: 100vw;
+        height: calc(70vh - 7rem);
+        padding: 0 3rem 0 3rem;
+    }
+
+    .Hero-sec .slider .item {
+        position: absolute;
+        inset: 0 0 0 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: 0.3s;
+    }
+    
+    .Hero-sec .slider .item img {
+        width: 100vw;
+        height: 100%;
+        object-fit: fill;
+        object-position: center;
+    }
+
+    .Hero-sec .slider .item .image-des {
+
+        position: absolute;
+        z-index: 1;
+        left: 0;
+        top: 100px;
+        width: 80%;
+        padding: 0 3rem 0 3rem;
+        color: white;
+    }
+    
+    
+    .image-des h4 {
+        font-size: 1rem;
+        padding-bottom: 0.5rem;
+    }
+    .image-des h1 {
+        font-size: 2rem;
+        padding-bottom: 1rem;
+        letter-spacing: 1px;
+    }
+    .image-des p {
+        font-size: 1rem;
+        padding-bottom: 2rem;
+    }
+    .image-des button {
+        width: 10rem;
+        height: 25px;
+        background-color: #FF0000;
+        border: none;
+        border-radius: 25px;
+        color: white;
+        outline: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .image-des button a {
+        color: #FFE8C5;
+        font-size: 1.8rem;
+    }
+
+    .Move-btn {
+        position: absolute;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        right: 5rem ;
+        top :25%;
+    }
+    .Move-btn button {
+        width: 30px;
+        height: 30px;
+        background-color: transparent;
+        border: 1px solid white;
+        border-radius: 25px;
+        transition: all 0.3s ease;
+    }
+    button i {
+        color: white;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+
+    .Radion-btn {
+        position: absolute;
+        z-index: 11;
+        bottom: 20px;
+        /* background-color: aqua; */
+        width: 100%;
+        height: 25px;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .Radion-btn .radio {
+        width: 10px;
+        height: 10px;
+        background-color: white;
+        border: none;
+        border-radius: 25px;
+        filter: brightness(0.5);
+        transition: all 0.3s ease;
+    }
+    
+    .Radion-btn .radio.slider1 {
+        width: 25px;
+        filter: brightness(1);
+    }
+
+
+    
+
+}
+@media (max-width:500px) {
+
+
+    .Hero-sec {
+        position: relative;
+        width: 100vw;
+        height: calc(50vh - 7rem);
+        padding: 0 2rem 0 2rem;
+    }
+
+    .Hero-sec .slider .item {
+        position: absolute;
+        inset: 0 0 0 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: 0.3s;
+    }
+    
+    .Hero-sec .slider .item img {
+        width: 100vw;
+        height: 100%;
+        object-fit: fill;
+        object-position: center;
+    }
+
+    .Hero-sec .slider .item .image-des {
+
+        position: absolute;
+        z-index: 1;
+        left: 0;
+        top: 80px;
+        width: 80%;
+        color: white;
+    }
+    
+    .image-des h4 {
+        font-size: 0.7rem;
+        padding-bottom: 0.5rem;
+    }
+    .image-des h1 {
+        font-size: 1.5rem;
+        padding-bottom: 1rem;
+        letter-spacing: 1px;
+    }
+    .image-des p {
+        font-size: 0.7rem;
+        padding-bottom: 2rem;
+    }
+    .image-des button {
+        width: 8rem;
+        height: 20px;
+        font-size: 0.2rem;
+        background-color: #FF0000;
+        border: none;
+        border-radius: 25px;
+        color: white;
+        outline: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .image-des button a {
+        color: #FFE8C5;
+        font-size: 1.2rem;
+    }
+
+    .Move-btn {
+        position: absolute;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        right: 5rem ;
+        top :20%;
+    }
+    .Move-btn button {
+        width: 25px;
+        height: 25px;
+        background-color: transparent;
+        border: 1px solid white;
+        border-radius: 25px;
+        transition: all 0.3s ease;
+    }
+    button i {
+        color: white;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+        text-align: center;
+    }
+
+    .Radion-btn {
+        position: absolute;
+        z-index: 11;
+        bottom: 20px;
+        /* background-color: aqua; */
+        width: 100%;
+        height: 25px;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .Radion-btn .radio {
+        width: 10px;
+        height: 10px;
+        background-color: white;
+        border: none;
+        border-radius: 25px;
+        filter: brightness(0.5);
+        transition: all 0.3s ease;
+    }
+    
+    .Radion-btn .radio.slider1 {
+        width: 25px;
+        filter: brightness(1);
+    }
+
+
+
+
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------------
+//        TRENDING GAMES SECTION 
+------------------------------------------------------------------------------------------------------------------------------- */
+
+
+.appCont {
+
+    width: 100vw;
+    padding: 5rem 5rem 0 5rem;
+    
+
+
+}
+.appHeading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 3rem;
+}
+
+.appHeading h1 {
+    color: #FF0000;
+    letter-spacing: 2px;
+    font-size: 3rem;
+    text-shadow: 0 2px 3px black;
+}
+
+.appHeading button {
+    width: 9rem;
+    height: 25px;
+    background-color: #77CDFF;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    color: black;
+    font-weight: 700;
+}
+.appDataCont {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px , 1fr));
+    gap: 15px;
+}
+
+.appData {
+    border-radius: 5px;
+    box-shadow: 0 5px 3px black;
+    padding: 3rem;
+    min-height: 377px;
+    color: white;
+    background-color: #353535;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.appData:hover {
+    box-shadow: 0 3px 2px black;
+    transform: translateY(-4px);
+}
+
+.appData img {
+    width: 150px;
+    /* height: 100px; */ 
+    border-radius: 25px;
+    margin-bottom: 2rem;
+    transition: 0.3s ease;
+    
+}
+
+.appData img:hover {
+    transform: scale(1.03);
+}
+
+.gameDes h1 {
+
+    padding-bottom: 1rem;
+
+}
+.gameDes p {
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: #77CDFF;
+    padding-bottom: 3rem;
+}
+
+.gameDes .gDownload {
+    width: 15rem;
+    height: 35px;
+    background-color: #37AFE1;
+    border: none;
+    border-radius: 25px;
+}
+
+.gameDes .gDownload a{
+    color: rgb(228, 228, 228);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.gameDes .gDownload:hover {
+    background-color: #5cbee9;
+}
+
+
+
+/* -----------------> Responsive Games Data SEction  */
+
+@media (max-width:1000px){
+
+    .appCont {
+
+        width: 100vw;
+        padding: 3rem 3rem 0 3rem;
+    
+    
+    }
+
+    .appHeading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 3rem;
+    }
+    
+    .appHeading h1 {
+        color: #FF0000;
+        letter-spacing: 1.5px;
+        font-size: 1.5rem;
+        text-shadow: 0 2px 3px black;
+    }
+    
+    .appHeading button {
+        width: 7rem;
+        height: 20px;
+        background-color: #77CDFF;
+        border: none;
+        outline: none;
+        border-radius: 5px;
+        color: black;
+        font-weight: 700;
+    }
+}
+
+@media (max-width:500px){
+
+    .appDataCont {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px , 1fr));
+        gap: 10px;
+    }
+    
+    .appData {
+        border-radius: 5px;
+        box-shadow: 0 5px 3px black;
+        padding: 2rem;
+        min-height: 250px;
+        color: white;
+        background-color: #353535;
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+    .appData:hover {
+        box-shadow: 0 3px 2px black;
+        transform: translateY(-4px);
+    }
+    
+    .appData img {
+        width: 100px;
+        /* height: 100px; */ 
+        border-radius: 25px;
+        margin-bottom: 2rem;
+        transition: 0.3s ease;
+        
+    }
+    
+    .appData img:hover {
+        transform: scale(1.03);
+    }
+    
+    .gameDes h1 {
+    
+        padding-bottom: 1rem;
+    
+    }
+    .gameDes p {
+        font-weight: 800;
+        font-size: 1.1rem;
+        color: #77CDFF;
+        padding-bottom: 3rem;
+    }
+    
+    .gameDes .gDownload {
+        width: 10rem;
+        height: 35px;
+        background-color: #37AFE1;
+        border: none;
+        border-radius: 25px;
+    }
+    
+    .gameDes .gDownload a{
+        color: rgb(228, 228, 228);
+        text-decoration: none;
+        font-weight: 600;
+    }
+    
+    .gameDes .gDownload:hover {
+        background-color: #5cbee9;
+    }
+    
+    
+}
+
+
+@media (max-width:400px){
+
+    .appDataCont {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px , 1fr));
+        gap: 10px;
+    }
+    
+    .appData {
+        border-radius: 5px;
+        box-shadow: 0 5px 3px black;
+        padding: 1.5rem;
+        min-height: 250px;
+        color: white;
+        background-color: #353535;
+        text-align: center;
+        transition: all 0.3s ease;
+    }
+    .appData:hover {
+        box-shadow: 0 3px 2px black;
+        transform: translateY(-4px);
+    }
+    
+    .appData img {
+        width: 80px;
+        /* height: 100px; */ 
+        border-radius: 25px;
+        margin-bottom: 2rem;
+        transition: 0.3s ease;
+        
+    }
+    
+    .appData img:hover {
+        transform: scale(1.03);
+    }
+    
+    .gameDes h1 {
+    
+        padding-bottom: 1rem;
+    
+    }
+    .gameDes p {
+        font-weight: 800;
+        font-size: 1.1rem;
+        color: #77CDFF;
+        padding-bottom: 3rem;
+    }
+    
+    .gameDes .gDownload {
+        width: 10rem;
+        height: 35px;
+        background-color: #37AFE1;
+        border: none;
+        border-radius: 25px;
+    }
+    
+    .gameDes .gDownload a{
+        color: rgb(228, 228, 228);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.5rem;
+    }
+    
+    .gameDes .gDownload:hover {
+        background-color: #5cbee9;
+    }
+    
+    
+}
+
+
+
+
+/* -------------------------------------------------------------------------------------------------------------------------------
+//        TRENDING APP SECTION 
+------------------------------------------------------------------------------------------------------------------------------- */
+.mar {
+    margin-top: 40px;
+}
+
+
+
+
+
+
+
+
